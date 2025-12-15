@@ -37,8 +37,8 @@ archive (3)/
     └── Viral Pneumonia/
 ```
 
-*Note: The code currently points to `archive (3)\Covid19-dataset`. Ensure you update the path in the script to match your local folder.*
-
+*Note: Dataset used over here is downloaded form kaggle high Quality dataset link for which : https://www.kaggle.com/datasets/pranavraikokte/covid19-image-dataset*
+*Note : Donwload the Data set Before training the model into the above mentioned structure*
 -----
 
 ## 🛠️ Tech Stack
